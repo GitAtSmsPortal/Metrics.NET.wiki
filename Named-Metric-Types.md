@@ -1,6 +1,4 @@
-This feature is enabled through initial configuration of Metrics.Net.
-
-    Metric.Config.WithMetricTypeIdentifiers();
+This feature is enabled by default and cannot be disabled at present.
 
 This includes the metric type as part of the unique name identifier.
 
