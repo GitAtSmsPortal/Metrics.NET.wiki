@@ -1,6 +1,7 @@
 An Event is used to record the occurrence of something taking place.
 
 An event can be registered like any other metric type, although it does not accept a unit parameter.
+
     var evnt = Metric.Event("name");
     var evnt = Metric.Event("name", new MetricTags(new Dictionary<string,string> { {"tagKey","tagValue"} }));
 
