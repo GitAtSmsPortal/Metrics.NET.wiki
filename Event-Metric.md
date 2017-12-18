@@ -6,6 +6,7 @@ An event can be registered like any other metric type, although it does not acce
     var evnt = Metric.Event("name", new MetricTags(new Dictionary<string,string> { {"tagKey","tagValue"} }));
 
 The parameters for recording an event are optional fields and timestamp.
+
 The default timestamp if one is not specified will be a UTC timestamp taken at the moment of recording.
 The default field if none are specified will be the default or specified timestamp.
 
