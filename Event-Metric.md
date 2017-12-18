@@ -20,3 +20,5 @@ The default field if none are specified will be the default or specified timesta
     evnt.Record(fields, DateTime.UtcNow);
 
 To keep the memory usage low, there is an event metric cleaner that removes events once they have been reported (if there are reporters) otherwise will clear all events after some interval.
+
+Recording of events are thread safe.
