@@ -1,4 +1,4 @@
-This feature is enabled by default and cannot be disabled at the moment.
+This feature is enabled by default and cannot be disabled at present.
 
 This includes all tags specified for the metric as part of the unique name identifier.
 What this allows is a separation of metrics based not only on name, but on the uniqueness of the tags and their respective values too.
